@@ -47,8 +47,8 @@ Expected paths: `docs/05-requirement-backlog.md`, `evidence/week-05/`, `submissi
 | Field | Value |
 |---|---|
 | Commit message | `submit(w05): prioritized requirement backlog` |
-| Commit hash | [กรอกหลัง push] |
-| Submitted at | [กรอกหลัง push] |
+| Commit hash | `51025e3` / 11/08/2026 |
+| Submitted at | 11/08/2026 |
 | Known limitations / open questions | ทุก FR ยัง Priority ระดับ Draft เพราะอิงจาก Requirement Candidate ที่เป็น simulation (Week 4) ยังไม่ผ่านการยืนยันจากผู้ใช้จริง; FR-04 (fallback เน็ตล่ม) ยังไม่มีแนวทางแก้ที่ชัดเจน |
 
 ## 7. Revision after Feedback
